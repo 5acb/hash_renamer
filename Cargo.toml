@@ -1,0 +1,10 @@
+[package]
+name = "hash_renamer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sha2 = "0.11.0-pre.5"
+eframe = { version = "0.31.1", features = ["glow"] }
+rfd = "0.15.3"
+hex = "0.4"
